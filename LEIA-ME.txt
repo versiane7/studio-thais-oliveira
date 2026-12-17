@@ -1,0 +1,16 @@
+STUDIO THAIS OLIVEIRA
+=====================
+Site do studio (cílios + cursos), feito sobre o template-jbl.
+Next.js + TypeScript + GSAP/ScrollTrigger + Lenis.
+
+RODAR
+  npm install      (só na primeira vez)
+  npm run dev      -> http://localhost:3000
+
+ONDE MEXER
+  Textos, links, cores e fotos: src/lib/data.ts
+  Looks (espelhos redondos):    public/images/looks
+  Cursos:                       public/images/cursos
+  Fotos do studio:              public/images/studio
+
+A versão anterior do site está em versao-antiga.zip (pode apagar).
